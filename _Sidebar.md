@@ -1,1 +1,1 @@
-Test
+Deze wiki is gebouwd als begeleiding bij de labo's elektromechanica.
