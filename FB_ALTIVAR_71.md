@@ -6,3 +6,4 @@ byUnitId => Modbus adres
 bStart => start de motor  
 bStop => stop de motor  
 fFrequentie => setpunt frequentie  
+
